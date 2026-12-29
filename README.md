@@ -10,10 +10,15 @@ Interested in tech for transparency, collaboration and sustainable change.
 
 | Project | What it is | My role |
 | :-- | :-- | :-- |
+| **[samehere](https://samehereapp.vercel.app/)** | A shared treasury for communities and small teams: 2-of-3 approvals, spending requests with receipts, payments checked on-chain. Funded with $5K by the Stellar Development Foundation. | Product designer and developer. [Code](https://github.com/mlo-aa/samehere) |
+| **[Waytern](https://demo-waytern.vercel.app/)** | Sponsor real people, trips and projects. Funds stay in escrow on Stellar until there is proof. Live on mainnet. | Product designer and developer. [Code](https://github.com/WayTern-Labs/waytern) |
+| **[Maria Protocol](https://maria-protocol.up.railway.app/)** | Pay by the minute in USDC on Stellar. The meter runs with the call and the unused part goes back. | Product designer and developer. [Code](https://github.com/mlo-aa/maria-protocol) |
 | **[Senda](https://withsenda.site/)** | Sending money home as easily as sending a message, from a WhatsApp chat. | Co-Founder & CPO. Landing: [Senda.App](https://github.com/SendaLabs/Senda.App) |
 | **[TrustBid](https://trustbid.org/)** | Every fund leaves a trace: spending records NGOs can share with donors. | Product Designer / PM. [Code](https://github.com/TrustBid/platform) |
 | **[ZEEK Hub](https://zeek-hub.vercel.app/)** | The app volunteers of the [ZEEK](https://zeek.es/) builder community use to see their tasks, calendar and events. | UI design and product direction. [Code](https://github.com/ZEEKCR/zeek-hub) |
 | **[OFFERHUB](https://offer-hub.tech/)** | Open-source payments and escrow infrastructure for marketplaces. | Growth lead: brand and community. [Code](https://github.com/OFFER-HUB/OFFER-HUB) |
+
+Co-founder of [Niro Studio](https://nirostudio.vercel.app/), an independent product studio in Costa Rica.
 
 Each project is explained, with screens, at **[framedby.me](https://framedby.me)**.
 
