@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Emilio Alfaro, Product and interface designer, Costa Rica" width="100%">
+<img src="assets/banner-globe.png" alt="Emilio Alfaro, Product and interface designer, Costa Rica" width="100%">
 
 Product and interface designer from Costa Rica. I define the problem, design the flows, and take them into the frontend. I am not a career developer. I build with AI.
 
